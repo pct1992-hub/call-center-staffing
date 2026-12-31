@@ -4,8 +4,7 @@
 
 By Peter Thompson
 
-<!-- app-link -->
-**Staffing and Budget Planner:** the live link goes here once the app is online.
+**[Open the Staffing and Budget Planner](https://pct1992-call-center-staffing.streamlit.app)** to change the assumptions and see the new schedule and cost. If you see a sleep message, click the button to wake the app and wait about a minute.
 
 This project uses New York City's public 311 call data to forecast calls by the half hour, work out how many people are needed to answer 80% of them within 30 seconds, build the lowest-cost shifts, and turn the result into a yearly budget.
 
@@ -23,7 +22,7 @@ These results assume six-minute calls, 30% of paid time off the phone, benefits 
 
 ## See the Results
 
-- **App:** Staffing and Budget Planner. Change the call volume, call length, service target, or pay, and see the new schedule and cost. The app goes to sleep when nobody uses it. If you see a sleep message, click the button to wake it and wait about a minute.
+- **App:** [Staffing and Budget Planner](https://pct1992-call-center-staffing.streamlit.app). Change the call volume, call length, service target, or pay, and download the plan in Excel.
 - **Dashboard:** Call Demand Watch on Tableau Public shows when people call, what drives surges, and how the forecast compares with actual counts. The file is `dashboard/call_demand_watch.twbx`.
 - **Report:** [PDF](report/report.pdf) or HTML (`report/report.html`, download it to open it).
 - **One-page summary:** [PDF](report/summary.pdf).

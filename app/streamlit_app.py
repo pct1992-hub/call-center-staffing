@@ -34,7 +34,7 @@ D = p.Assumptions()
 
 st.set_page_config(page_title="Staffing and Budget Planner", page_icon="☎️", layout="wide")
 st.markdown("<style>.block-container{padding-top:2.2rem;max-width:1200px} h1{font-size:2.1rem} [data-testid='stHeading'] h2{font-size:1.55rem} [data-testid='stHeading'] h3{font-size:1.15rem}"
-            "[data-testid='stMetricValue']{font-size:1.9rem}</style>", unsafe_allow_html=True)
+            "[data-testid='stMetricValue']{font-size:1.9rem} [data-testid='stMetricLabel'],[data-testid='stMetricLabel'] *{white-space:normal;overflow:visible}</style>", unsafe_allow_html=True)
 
 
 # ---------- saved data and calculations ----------
@@ -214,7 +214,7 @@ c1, c2, c3, c4 = st.columns(4)
 c1.metric("People to Schedule", f"{people:,}", help="People on the schedule for the four forecast weeks. Everyone works five days a week.")
 c2.metric(f"Answered in {s.seconds} Seconds", f"{service['overall_share']:.0%}", None if s.scenario == NORMAL else f"{(service['overall_share'] - normal['overall_share']) * 100:+.0f} points vs. a normal week",
           help="Expected for the week, if calls arrive as forecast and some callers hang up. Real weeks vary more.")
-c3.metric("Annual Cost", dollars(year["total"]), help="Base pay, benefits, and overtime for one year.")
+c3.metric("Annual Cost", f"${year['total'] / 1e6:,.1f}M", help="Base pay, benefits, and overtime for one year.")
 c4.metric("Cost per Call", f"${year['cost_per_call']:,.2f}", help="Annual cost divided by calls in the year.")
 st.caption(f"The {a.target_share:.0%} target applies to every half hour and assumes nobody hangs up, so the expected result for a whole week is higher. Real weeks bring forecast errors."
            + (f" When the starting schedule was tested against {tested()['weeks']} weeks of past errors, it answered about {tested()['share']:.0%} of calls in time." if plan is saved and a == D else ""))
