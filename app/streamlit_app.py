@@ -211,7 +211,7 @@ year, curve = money(a, extra)
 
 changed = a != D or s.scenario != NORMAL
 st.info(("**These results use your assumptions.** " if changed else "**These are the starting assumptions.** ") +
-        "Call length, time off the phone, patience, benefits, and overtime pay are assumptions, not measured city figures.")
+        "The starting call length is a published city average. Time off the phone, patience, benefits, and overtime pay are examples, not city figures.")
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("People to Schedule", f"{people:,}", help="People on the schedule for the four forecast weeks. Everyone works five days a week.")
 c2.metric(f"Answered in {s.seconds} Seconds", f"{service['overall_share']:.0%}", None if s.scenario == NORMAL else f"{(service['overall_share'] - normal['overall_share']) * 100:+.0f} points vs. a normal week",

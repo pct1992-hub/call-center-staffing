@@ -18,12 +18,12 @@ This project uses New York City's public 311 call data to forecast calls by the 
 - **Better service costs more with each step.** Going from 80% to 90% adds about $0.87 million a year.
 - **Call length matters most.** One more minute per call adds about $3.1 million a year.
 
-These results assume six-minute calls, 30% of paid time off the phone, benefits at 50% of pay, and overtime at 1.5 times pay. Those are assumptions, not measured city figures. This is an independent project. NYC 311 did not review it, and the results do not show how 311 is staffed or how well it is run.
+These results assume six-minute calls, 30% of paid time off the phone, benefits at 50% of pay, and overtime at 1.5 times pay. Six minutes is a published city average. The rest are examples, not city figures. This is an independent project. NYC 311 did not review it, and the results do not show how 311 is staffed or how well it is run.
 
 ## See the Results
 
 - **App:** [Staffing and Budget Planner](https://pct1992-call-center-staffing.streamlit.app). Change the call volume, call length, service target, or pay, and download the plan in Excel.
-- **Dashboard:** Call Demand Watch on Tableau Public shows when people call, what drives surges, and how the forecast compares with actual counts. The file is `dashboard/call_demand_watch.twbx`.
+- **Dashboard:** [Call Demand Watch](https://public.tableau.com/app/profile/peter.thompson3425/viz/CallDemandWatch/WhenPeopleCall) on Tableau Public shows when people call, what drives surges, and how the forecast compares with actual counts. The file is `dashboard/call_demand_watch.twbx`.
 - **Report:** [PDF](report/report.pdf) or HTML (`report/report.html`, download it to open it).
 - **One-page summary:** [PDF](report/summary.pdf).
 

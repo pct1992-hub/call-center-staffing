@@ -1,5 +1,5 @@
 {
  "app": "https://pct1992-call-center-staffing.streamlit.app",
- "dashboard": "",
+ "dashboard": "https://public.tableau.com/app/profile/peter.thompson3425/viz/CallDemandWatch/WhenPeopleCall",
  "repository": "https://github.com/pct1992-hub/call-center-staffing"
 }
