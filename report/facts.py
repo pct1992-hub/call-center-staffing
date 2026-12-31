@@ -47,4 +47,11 @@ def pct(x, digits=0):
 
 def link(name, words, missing):
     return Markdown(f"[{words}]({LINKS[name]})." if LINKS[name] else missing)
+
+
+def status(more=""):
+    """The work in progress note. It disappears when the status in links.json is empty."""
+    return Markdown(f"**{LINKS['status']}** {more}".strip() if LINKS["status"] else "")
+
+
 plan_weeks = stress.loc["Plan", "Weeks That Meet 80%"]

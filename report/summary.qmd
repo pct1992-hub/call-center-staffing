@@ -46,6 +46,8 @@ from facts import *
 ```
 :::
 
+`{python} status()`
+
 **A call center with New York City's public 311 call pattern would need `{python} f"{Y['positions']}"` positions and about `{python} mil(Y['total'])` a year to answer 80% of calls within 30 seconds.** That is `{python} f"${Y['cost_per_call']:.2f}"` a call.
 
 `{python} link("app", "Open the Staffing and Budget Planner", "**Staffing and Budget Planner:** the live link goes here once the app is online.")` Change the call volume, call length, service target, or pay, and see the new schedule and cost.

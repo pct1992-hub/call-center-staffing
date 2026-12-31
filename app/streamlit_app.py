@@ -18,7 +18,8 @@ sys.path.insert(0, str(HERE))
 import excel_report
 import planner as p
 
-APP_LINK = json.load(open(HERE / "data" / "links.json"))["app"]          # empty until the app is online
+LINKS = json.load(open(HERE / "data" / "links.json"))
+APP_LINK, STATUS = LINKS["app"], LINKS["status"]          # leave status empty once the results are final
 BLUE, ORANGE, AQUA, INK, MUTED, GRID = "#257de0", "#f47230", "#00b894", "#191919", "#666666", "#e4e6ea"
 RAMP = ["#f3f8fe", "#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 NORMAL, COLD, HOLIDAY, VACANT = "Normal Week", "Cold Snap", "Holiday Week", "Vacant Positions"
@@ -180,6 +181,8 @@ else:
         plan = solve(tuple(map(tuple, need.tolist())), part_share, tuple(map(tuple, first_need.tolist())))
 
 st.title("Staffing and Budget Planner")
+if STATUS:
+    st.warning(f"**{STATUS}** The forecast will then be compared with the actual counts.")
 st.write("How many people does a call center like NYC 311 need, when should they work, and what does it cost? The forecast covers January 11 to February 7, 2027, and comes from public counts of 311 inquiries.")
 st.caption("On a phone, open the menu at the top left to change the assumptions. This is an independent project by Peter Thompson. NYC 311 did not review it.")
 
@@ -326,5 +329,5 @@ with tab5:
     st.caption("Data: 311 Call Center Inquiry and Citywide Payroll Data, NYC Open Data. Weather: NOAA National Centers for Environmental Information.")
 
 st.divider()
-st.download_button("Download the Plan in Excel", excel_report.build(a, plan, need, service, year, curve, s.scenario, APP_LINK), "Staffing and Budget Plan.xlsx",
+st.download_button("Download the Plan in Excel", excel_report.build(a, plan, need, service, year, curve, s.scenario, APP_LINK, STATUS), "Staffing and Budget Plan.xlsx",
                    "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", type="primary")

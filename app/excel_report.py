@@ -25,7 +25,7 @@ def widths(ws, sizes):
         ws.column_dimensions[col(i)].width = w
 
 
-def build(a, plan, need, service, months, curve, scenario, link):
+def build(a, plan, need, service, months, curve, scenario, link, status=""):
     wb = Workbook()
     wb.properties.creator = wb.properties.lastModifiedBy = "Peter Thompson"
     wb.properties.title = "Staffing and Budget Planner"
@@ -34,6 +34,8 @@ def build(a, plan, need, service, months, curve, scenario, link):
     ws.title = "Assumptions"
     ws["A1"], ws["A1"].font = "Staffing and Budget Planner", Font(bold=True, size=14)
     ws["A2"] = "These results use the assumptions below. They are for a call center like NYC 311, not NYC 311 itself."
+    if status:
+        ws["A3"], ws["A3"].font = status, BOLD
     header(ws, 4, ["Assumption", "Value", "Where It Comes From"])
     rows = [("Change in Call Volume", a.volume_change, SHARE, "Your choice"), ("Calls Missing from the Public File", a.missing_calls, SHARE, "Your choice"),
             ("Share Moved to Digital Channels", a.digital_share, SHARE, "Your choice"), ("Average Call Length (Minutes)", a.call_minutes, "0.0", "Default is a published city average of about six minutes"),

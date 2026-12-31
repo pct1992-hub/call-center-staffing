@@ -46,6 +46,8 @@ best = "Blend"
 plan = stress.loc["Plan"]
 ```
 
+`{python} status("The forecast was saved on December 30, 2026. Once its four weeks end, it will be compared with the actual counts.")`
+
 ## Summary
 
 This project uses New York City's public 311 call data to forecast calls by the half hour, work out how many people are needed to answer them, build the shifts, and turn the result into a yearly budget.

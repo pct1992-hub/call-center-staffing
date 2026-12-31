@@ -4,6 +4,8 @@
 
 By Peter Thompson
 
+> **Work in progress: final results due after February 7, 2027.** The forecast was saved on December 30, 2026. Once its four weeks end, it will be compared with the actual counts.
+
 **[Open the Staffing and Budget Planner](https://pct1992-call-center-staffing.streamlit.app)** to change the assumptions and see the new schedule and cost. If you see a sleep message, click the button to wake the app and wait about a minute.
 
 This project uses New York City's public 311 call data to forecast calls by the half hour, work out how many people are needed to answer 80% of them within 30 seconds, build the lowest-cost shifts, and turn the result into a yearly budget.
