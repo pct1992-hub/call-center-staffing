@@ -1,0 +1,23 @@
+# Password file. Never commit it.
+.env
+
+# Raw data: the Python steps download it again
+data/raw/
+
+# Large files that the steps rebuild
+data/processed/calls.csv
+data/processed/tableau/calls.csv
+
+# Private planning notes and drafts
+*Context Brief.md
+Portfolio Page Draft.md
+dashboard/build_workbook.py
+
+# Local files
+.venv/
+__pycache__/
+.pytest_cache/
+.quarto/
+**/*.quarto_ipynb
+
+/.quarto/

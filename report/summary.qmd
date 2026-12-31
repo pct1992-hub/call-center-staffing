@@ -1,0 +1,79 @@
+---
+title: "Call Center Staffing and Labor Budget"
+jupyter: python3
+tbl-colwidths: false
+execute:
+  echo: false
+  warning: false
+format:
+  html:
+    subtitle: "One-Page Summary for Operations and Finance"
+    author: "Peter Thompson"
+    date: 2026-12-30
+    date-format: "MMMM D, YYYY"
+    embed-resources: true
+    theme: cosmo
+    format-links: false
+  typst:
+    subtitle: "One-Page Summary for Operations and Finance"
+    include-in-header:
+      - text: |
+          #set document(author: "Peter Thompson")
+    papersize: us-letter
+    margin:
+      x: 0.8in
+      y: 0.55in
+    fontsize: 9.5pt
+    mainfont: "Segoe UI"
+    fig-pos: "H"
+    include-before-body:
+      - text: |
+          #set par(leading: 0.55em, spacing: 0.75em)
+          #show heading: set block(above: 0.9em, below: 0.5em)
+          #show table: set text(size: 9pt)
+          #show link: set text(fill: rgb("#1f5fae"))
+---
+
+```{python}
+import sys
+sys.path.insert(0, ".")
+from facts import *
+```
+
+::: {.content-visible when-format="typst"}
+```{=typst}
+#align(center)[Peter Thompson, December 30, 2026]
+```
+:::
+
+**A call center with New York City's public 311 call pattern would need `{python} f"{Y['positions']}"` positions and about `{python} mil(Y['total'])` a year to answer 80% of calls within 30 seconds.** That is `{python} f"${Y['cost_per_call']:.2f}"` a call.
+
+`{python} link("app", "Open the Staffing and Budget Planner", "**Staffing and Budget Planner:** the live link goes here once the app is online.")` Change the call volume, call length, service target, or pay, and see the new schedule and cost.
+
+## What to Plan For
+
+| Question | Answer |
+| :--- | :--- |
+| People on the Schedule, January 11 to February 7, 2027 | `{python} f"{Z['people']}"` |
+| Positions for a Full Year | `{python} f"{Y['positions']}"`, with overtime in the busier months |
+| Annual Cost | `{python} f"${Y['total'] / 1e6:.1f}M: ${Y['base_pay'] / 1e6:.1f}M base pay, ${Y['benefits'] / 1e6:.1f}M benefits, ${Y['overtime'] / 1e6:.1f}M overtime"` |
+| Busiest Time | Mondays, 10 a.m. to 11 a.m., with `{python} f"{Z['peak_scheduled']}"` people scheduled |
+| Riskiest Hours | 4 p.m. to 8 p.m., when a forecast miss hurts service most |
+
+![](../outputs/chart_heatmap.png){width="70%" fig-align="center" fig-alt="Heatmap of people needed by half hour and weekday. Weekdays from 9 a.m. to 5 p.m. are darkest."}
+
+## For Operations
+
+- **Schedule:** the lowest-cost shifts need `{python} f"{Z['people']}"` people. Shifts that begin on the hour need `{python} f"{simple.iloc[1, 0]:.0f}"` and are simpler to run. Three fixed shifts need `{python} f"{simple.iloc[2, 0]:.0f}"`.
+- **Risk:** tested against 100 weeks of past forecast errors, the schedule met the target in `{python} f"{plan_weeks * 100:.0f}"`. The worst weeks came with or after winter storms, and in early September.
+- **In a surge:** move training and meetings first, then add a recorded message about the main topic, then offer overtime.
+
+## For Finance
+
+- **Cost of better service:** a 90% target adds about `{python} mil(curve.loc[0.9, 'Annual Cost'] - curve.loc[0.8, 'Annual Cost'], 2)` a year. A 70% target saves about `{python} mil(curve.loc[0.8, 'Annual Cost'] - curve.loc[0.7, 'Annual Cost'], 2)`.
+- **Biggest unknown:** call length. One more minute per call adds about `{python} mil(matters.loc['Call Length', 'Higher'])` a year.
+- **Not included:** supervisors, hiring, training, phones, and space.
+
+## Before Using These Numbers
+
+Six-minute calls, 30% of paid time off the phone, benefits at 50% of pay, and overtime at 1.5 times pay are assumptions. Pay is the city's median for the job, $25.76 an hour. The public file misses some calls, so real volume would be higher. This is an independent project. NYC 311 did not review it, and the results do not show how 311 is staffed or how well it is run.

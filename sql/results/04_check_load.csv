@@ -1,0 +1,12 @@
+check_name,brief,loaded,matches
+Calendar 2023,4335455,4335455,t
+Calendar 2024,4252834,4252834,t
+Calendar 2025,3809689,3809689,t
+"November 2 to 29, 2026",254777,254777,t
+The four Mondays,50757,50757,t
+The four Sundays,19092,19092,t
+10:00 to 10:59 a.m.,22766,22766,t
+3:00 to 3:59 a.m.,2319,2319,t
+Half-hour total equals topic total,19512989,19512989,t
+first_day,last_day,days,half_hours,inquiries
+2022-01-01,2026-12-28,1823,87347,19512989

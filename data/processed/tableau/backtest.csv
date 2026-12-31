@@ -1,0 +1,11 @@
+Method,Measure,Average Error
+Blend,Error by Day,0.0759
+Blend,Error by Half Hour,0.1186
+LightGBM,Error by Day,0.0839
+LightGBM,Error by Half Hour,0.1219
+Simple Average (4 Weeks),Error by Day,0.0963
+Simple Average (4 Weeks),Error by Half Hour,0.1418
+Simple Average (6 Weeks),Error by Day,0.0923
+Simple Average (6 Weeks),Error by Half Hour,0.1363
+Weekly Pattern,Error by Day,0.0870
+Weekly Pattern,Error by Half Hour,0.1291

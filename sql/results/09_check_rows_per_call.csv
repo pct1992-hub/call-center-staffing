@@ -1,0 +1,17 @@
+day,same_second,expected_from_1s,expected_from_10s,expected_from_60s
+2022-11-02,3968,1524,1561,1619
+2023-11-01,4941,2029,2032,2031
+2024-11-06,5077,1973,1827,1884
+2025-11-05,3866,1239,1213,1225
+2026-11-04,3838,1221,1269,1318
+year,inquiries,estimated_separate_calls,inquiries_per_call
+2022,3507338,2844694,1.23
+2023,4335455,3499650,1.24
+2024,4252834,3395231,1.25
+2025,3809689,3051899,1.25
+2026,3607673,2862686,1.26
+part_of_day,inquiries_per_call
+1. Midnight to 7 a.m.,1.19
+2. 7 a.m. to noon,1.26
+3. Noon to 5 p.m.,1.27
+4. 5 p.m. to midnight,1.24

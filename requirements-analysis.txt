@@ -1,0 +1,9 @@
+-r requirements.txt
+statsmodels==0.15.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+requests==2.34.2
+jupyter==1.1.1
+tabulate==0.10.0
+pytest==9.2.0
+tableauhyperapi==0.0.27995

@@ -1,0 +1,626 @@
+method,period,measure,value
+Simple Average (4 Weeks),2025-01-06,Error by Half Hour,0.16419
+Simple Average (4 Weeks),2025-01-06,Error by Day,0.13469
+Simple Average (4 Weeks),2025-01-06,Bias,-0.07583
+Simple Average (4 Weeks),2025-01-06,Error in Busiest Half Hours,0.14569
+Simple Average (4 Weeks),2025-01-06,Bias in Busiest Half Hours,-0.01649
+Simple Average (6 Weeks),2025-01-06,Error by Half Hour,0.13478
+Simple Average (6 Weeks),2025-01-06,Error by Day,0.09626
+Simple Average (6 Weeks),2025-01-06,Bias,-0.03802
+Simple Average (6 Weeks),2025-01-06,Error in Busiest Half Hours,0.12448
+Simple Average (6 Weeks),2025-01-06,Bias in Busiest Half Hours,0.02097
+Weekly Pattern,2025-01-06,Error by Half Hour,0.10049
+Weekly Pattern,2025-01-06,Error by Day,0.05147
+Weekly Pattern,2025-01-06,Bias,0.00054
+Weekly Pattern,2025-01-06,Error in Busiest Half Hours,0.05471
+Weekly Pattern,2025-01-06,Bias in Busiest Half Hours,-0.00658
+LightGBM,2025-01-06,Error by Half Hour,0.11324
+LightGBM,2025-01-06,Error by Day,0.08281
+LightGBM,2025-01-06,Bias,0.06060
+LightGBM,2025-01-06,Error in Busiest Half Hours,0.06722
+LightGBM,2025-01-06,Bias in Busiest Half Hours,0.03103
+Blend,2025-01-06,Error by Half Hour,0.10113
+Blend,2025-01-06,Error by Day,0.06362
+Blend,2025-01-06,Bias,0.03057
+Blend,2025-01-06,Error in Busiest Half Hours,0.05513
+Blend,2025-01-06,Bias in Busiest Half Hours,0.00864
+Simple Average (4 Weeks),2025-02-03,Error by Half Hour,0.16504
+Simple Average (4 Weeks),2025-02-03,Error by Day,0.11653
+Simple Average (4 Weeks),2025-02-03,Bias,-0.07603
+Simple Average (4 Weeks),2025-02-03,Error in Busiest Half Hours,0.11196
+Simple Average (4 Weeks),2025-02-03,Bias in Busiest Half Hours,-0.01685
+Simple Average (6 Weeks),2025-02-03,Error by Half Hour,0.14692
+Simple Average (6 Weeks),2025-02-03,Error by Day,0.10230
+Simple Average (6 Weeks),2025-02-03,Bias,-0.05807
+Simple Average (6 Weeks),2025-02-03,Error in Busiest Half Hours,0.11411
+Simple Average (6 Weeks),2025-02-03,Bias in Busiest Half Hours,-0.03506
+Weekly Pattern,2025-02-03,Error by Half Hour,0.09574
+Weekly Pattern,2025-02-03,Error by Day,0.03988
+Weekly Pattern,2025-02-03,Bias,-0.01587
+Weekly Pattern,2025-02-03,Error in Busiest Half Hours,0.07136
+Weekly Pattern,2025-02-03,Bias in Busiest Half Hours,-0.01678
+LightGBM,2025-02-03,Error by Half Hour,0.09586
+LightGBM,2025-02-03,Error by Day,0.04875
+LightGBM,2025-02-03,Bias,0.03632
+LightGBM,2025-02-03,Error in Busiest Half Hours,0.07469
+LightGBM,2025-02-03,Bias in Busiest Half Hours,0.04218
+Blend,2025-02-03,Error by Half Hour,0.09002
+Blend,2025-02-03,Error by Day,0.03808
+Blend,2025-02-03,Bias,0.01023
+Blend,2025-02-03,Error in Busiest Half Hours,0.06955
+Blend,2025-02-03,Bias in Busiest Half Hours,0.01237
+Simple Average (4 Weeks),2025-03-03,Error by Half Hour,0.09736
+Simple Average (4 Weeks),2025-03-03,Error by Day,0.04100
+Simple Average (4 Weeks),2025-03-03,Bias,-0.00070
+Simple Average (4 Weeks),2025-03-03,Error in Busiest Half Hours,0.06008
+Simple Average (4 Weeks),2025-03-03,Bias in Busiest Half Hours,0.01792
+Simple Average (6 Weeks),2025-03-03,Error by Half Hour,0.10460
+Simple Average (6 Weeks),2025-03-03,Error by Day,0.05622
+Simple Average (6 Weeks),2025-03-03,Bias,-0.00066
+Simple Average (6 Weeks),2025-03-03,Error in Busiest Half Hours,0.06805
+Simple Average (6 Weeks),2025-03-03,Bias in Busiest Half Hours,0.04387
+Weekly Pattern,2025-03-03,Error by Half Hour,0.09251
+Weekly Pattern,2025-03-03,Error by Day,0.02817
+Weekly Pattern,2025-03-03,Bias,-0.00016
+Weekly Pattern,2025-03-03,Error in Busiest Half Hours,0.05869
+Weekly Pattern,2025-03-03,Bias in Busiest Half Hours,0.02165
+LightGBM,2025-03-03,Error by Half Hour,0.09536
+LightGBM,2025-03-03,Error by Day,0.04808
+LightGBM,2025-03-03,Bias,0.03132
+LightGBM,2025-03-03,Error in Busiest Half Hours,0.06775
+LightGBM,2025-03-03,Bias in Busiest Half Hours,0.04900
+Blend,2025-03-03,Error by Half Hour,0.09096
+Blend,2025-03-03,Error by Day,0.03627
+Blend,2025-03-03,Bias,0.01558
+Blend,2025-03-03,Error in Busiest Half Hours,0.06127
+Blend,2025-03-03,Bias in Busiest Half Hours,0.03476
+Simple Average (4 Weeks),2025-03-31,Error by Half Hour,0.11150
+Simple Average (4 Weeks),2025-03-31,Error by Day,0.05940
+Simple Average (4 Weeks),2025-03-31,Bias,-0.03729
+Simple Average (4 Weeks),2025-03-31,Error in Busiest Half Hours,0.08516
+Simple Average (4 Weeks),2025-03-31,Bias in Busiest Half Hours,-0.03335
+Simple Average (6 Weeks),2025-03-31,Error by Half Hour,0.11814
+Simple Average (6 Weeks),2025-03-31,Error by Day,0.07385
+Simple Average (6 Weeks),2025-03-31,Bias,-0.05442
+Simple Average (6 Weeks),2025-03-31,Error in Busiest Half Hours,0.09267
+Simple Average (6 Weeks),2025-03-31,Bias in Busiest Half Hours,-0.05934
+Weekly Pattern,2025-03-31,Error by Half Hour,0.11978
+Weekly Pattern,2025-03-31,Error by Day,0.07442
+Weekly Pattern,2025-03-31,Bias,-0.05665
+Weekly Pattern,2025-03-31,Error in Busiest Half Hours,0.09552
+Weekly Pattern,2025-03-31,Bias in Busiest Half Hours,-0.06250
+LightGBM,2025-03-31,Error by Half Hour,0.12296
+LightGBM,2025-03-31,Error by Day,0.08137
+LightGBM,2025-03-31,Bias,-0.06510
+LightGBM,2025-03-31,Error in Busiest Half Hours,0.10610
+LightGBM,2025-03-31,Bias in Busiest Half Hours,-0.08473
+Blend,2025-03-31,Error by Half Hour,0.12000
+Blend,2025-03-31,Error by Day,0.07770
+Blend,2025-03-31,Bias,-0.06088
+Blend,2025-03-31,Error in Busiest Half Hours,0.10236
+Blend,2025-03-31,Bias in Busiest Half Hours,-0.07722
+Simple Average (4 Weeks),2025-04-28,Error by Half Hour,0.10723
+Simple Average (4 Weeks),2025-04-28,Error by Day,0.04152
+Simple Average (4 Weeks),2025-04-28,Bias,0.02966
+Simple Average (4 Weeks),2025-04-28,Error in Busiest Half Hours,0.09236
+Simple Average (4 Weeks),2025-04-28,Bias in Busiest Half Hours,0.07225
+Simple Average (6 Weeks),2025-04-28,Error by Half Hour,0.09630
+Simple Average (6 Weeks),2025-04-28,Error by Day,0.03394
+Simple Average (6 Weeks),2025-04-28,Bias,0.01077
+Simple Average (6 Weeks),2025-04-28,Error in Busiest Half Hours,0.06886
+Simple Average (6 Weeks),2025-04-28,Bias in Busiest Half Hours,0.03864
+Weekly Pattern,2025-04-28,Error by Half Hour,0.09113
+Weekly Pattern,2025-04-28,Error by Day,0.03114
+Weekly Pattern,2025-04-28,Bias,0.01145
+Weekly Pattern,2025-04-28,Error in Busiest Half Hours,0.06080
+Weekly Pattern,2025-04-28,Bias in Busiest Half Hours,0.02230
+LightGBM,2025-04-28,Error by Half Hour,0.09909
+LightGBM,2025-04-28,Error by Day,0.05130
+LightGBM,2025-04-28,Bias,0.04115
+LightGBM,2025-04-28,Error in Busiest Half Hours,0.07975
+LightGBM,2025-04-28,Bias in Busiest Half Hours,0.05090
+Blend,2025-04-28,Error by Half Hour,0.09309
+Blend,2025-04-28,Error by Day,0.03922
+Blend,2025-04-28,Bias,0.02630
+Blend,2025-04-28,Error in Busiest Half Hours,0.06651
+Blend,2025-04-28,Bias in Busiest Half Hours,0.03393
+Simple Average (4 Weeks),2025-05-26,Error by Half Hour,0.12519
+Simple Average (4 Weeks),2025-05-26,Error by Day,0.07362
+Simple Average (4 Weeks),2025-05-26,Bias,0.00421
+Simple Average (4 Weeks),2025-05-26,Error in Busiest Half Hours,0.13783
+Simple Average (4 Weeks),2025-05-26,Bias in Busiest Half Hours,0.08851
+Simple Average (6 Weeks),2025-05-26,Error by Half Hour,0.12317
+Simple Average (6 Weeks),2025-05-26,Error by Day,0.06781
+Simple Average (6 Weeks),2025-05-26,Bias,0.02600
+Simple Average (6 Weeks),2025-05-26,Error in Busiest Half Hours,0.13216
+Simple Average (6 Weeks),2025-05-26,Bias in Busiest Half Hours,0.09954
+Weekly Pattern,2025-05-26,Error by Half Hour,0.09907
+Weekly Pattern,2025-05-26,Error by Day,0.04855
+Weekly Pattern,2025-05-26,Bias,-0.04014
+Weekly Pattern,2025-05-26,Error in Busiest Half Hours,0.06002
+Weekly Pattern,2025-05-26,Bias in Busiest Half Hours,-0.00503
+LightGBM,2025-05-26,Error by Half Hour,0.13097
+LightGBM,2025-05-26,Error by Day,0.10107
+LightGBM,2025-05-26,Bias,0.09752
+LightGBM,2025-05-26,Error in Busiest Half Hours,0.13061
+LightGBM,2025-05-26,Bias in Busiest Half Hours,0.12117
+Blend,2025-05-26,Error by Half Hour,0.09850
+Blend,2025-05-26,Error by Day,0.04716
+Blend,2025-05-26,Bias,0.02869
+Blend,2025-05-26,Error in Busiest Half Hours,0.07929
+Blend,2025-05-26,Bias in Busiest Half Hours,0.05482
+Simple Average (4 Weeks),2025-06-23,Error by Half Hour,0.14287
+Simple Average (4 Weeks),2025-06-23,Error by Day,0.07909
+Simple Average (4 Weeks),2025-06-23,Bias,-0.02781
+Simple Average (4 Weeks),2025-06-23,Error in Busiest Half Hours,0.11191
+Simple Average (4 Weeks),2025-06-23,Bias in Busiest Half Hours,0.04995
+Simple Average (6 Weeks),2025-06-23,Error by Half Hour,0.13600
+Simple Average (6 Weeks),2025-06-23,Error by Day,0.07138
+Simple Average (6 Weeks),2025-06-23,Bias,-0.02333
+Simple Average (6 Weeks),2025-06-23,Error in Busiest Half Hours,0.10723
+Simple Average (6 Weeks),2025-06-23,Bias in Busiest Half Hours,0.02546
+Weekly Pattern,2025-06-23,Error by Half Hour,0.11921
+Weekly Pattern,2025-06-23,Error by Day,0.05197
+Weekly Pattern,2025-06-23,Bias,-0.04291
+Weekly Pattern,2025-06-23,Error in Busiest Half Hours,0.09054
+Weekly Pattern,2025-06-23,Bias in Busiest Half Hours,0.02671
+LightGBM,2025-06-23,Error by Half Hour,0.11330
+LightGBM,2025-06-23,Error by Day,0.04346
+LightGBM,2025-06-23,Bias,-0.00020
+LightGBM,2025-06-23,Error in Busiest Half Hours,0.09061
+LightGBM,2025-06-23,Bias in Busiest Half Hours,0.05195
+Blend,2025-06-23,Error by Half Hour,0.11313
+Blend,2025-06-23,Error by Day,0.04026
+Blend,2025-06-23,Bias,-0.02156
+Blend,2025-06-23,Error in Busiest Half Hours,0.08978
+Blend,2025-06-23,Bias in Busiest Half Hours,0.03322
+Simple Average (4 Weeks),2025-07-21,Error by Half Hour,0.13149
+Simple Average (4 Weeks),2025-07-21,Error by Day,0.08640
+Simple Average (4 Weeks),2025-07-21,Bias,0.07808
+Simple Average (4 Weeks),2025-07-21,Error in Busiest Half Hours,0.12599
+Simple Average (4 Weeks),2025-07-21,Bias in Busiest Half Hours,0.11336
+Simple Average (6 Weeks),2025-07-21,Error by Half Hour,0.12790
+Simple Average (6 Weeks),2025-07-21,Error by Day,0.09100
+Simple Average (6 Weeks),2025-07-21,Bias,0.08489
+Simple Average (6 Weeks),2025-07-21,Error in Busiest Half Hours,0.11897
+Simple Average (6 Weeks),2025-07-21,Bias in Busiest Half Hours,0.10810
+Weekly Pattern,2025-07-21,Error by Half Hour,0.12722
+Weekly Pattern,2025-07-21,Error by Day,0.09290
+Weekly Pattern,2025-07-21,Bias,0.08919
+Weekly Pattern,2025-07-21,Error in Busiest Half Hours,0.11389
+Weekly Pattern,2025-07-21,Bias in Busiest Half Hours,0.09974
+LightGBM,2025-07-21,Error by Half Hour,0.11467
+LightGBM,2025-07-21,Error by Day,0.07102
+LightGBM,2025-07-21,Bias,0.06107
+LightGBM,2025-07-21,Error in Busiest Half Hours,0.09745
+LightGBM,2025-07-21,Bias in Busiest Half Hours,0.07055
+Blend,2025-07-21,Error by Half Hour,0.11958
+Blend,2025-07-21,Error by Day,0.08120
+Blend,2025-07-21,Bias,0.07513
+Blend,2025-07-21,Error in Busiest Half Hours,0.10325
+Blend,2025-07-21,Bias in Busiest Half Hours,0.08312
+Simple Average (4 Weeks),2025-08-18,Error by Half Hour,0.20867
+Simple Average (4 Weeks),2025-08-18,Error by Day,0.17777
+Simple Average (4 Weeks),2025-08-18,Bias,0.17777
+Simple Average (4 Weeks),2025-08-18,Error in Busiest Half Hours,0.21505
+Simple Average (4 Weeks),2025-08-18,Bias in Busiest Half Hours,0.21261
+Simple Average (6 Weeks),2025-08-18,Error by Half Hour,0.20634
+Simple Average (6 Weeks),2025-08-18,Error by Day,0.18103
+Simple Average (6 Weeks),2025-08-18,Bias,0.18103
+Simple Average (6 Weeks),2025-08-18,Error in Busiest Half Hours,0.23182
+Simple Average (6 Weeks),2025-08-18,Bias in Busiest Half Hours,0.22970
+Weekly Pattern,2025-08-18,Error by Half Hour,0.13458
+Weekly Pattern,2025-08-18,Error by Day,0.08881
+Weekly Pattern,2025-08-18,Bias,0.08872
+Weekly Pattern,2025-08-18,Error in Busiest Half Hours,0.08884
+Weekly Pattern,2025-08-18,Bias in Busiest Half Hours,0.06994
+LightGBM,2025-08-18,Error by Half Hour,0.16881
+LightGBM,2025-08-18,Error by Day,0.14010
+LightGBM,2025-08-18,Bias,0.14010
+LightGBM,2025-08-18,Error in Busiest Half Hours,0.13241
+LightGBM,2025-08-18,Bias in Busiest Half Hours,0.12909
+Blend,2025-08-18,Error by Half Hour,0.14772
+Blend,2025-08-18,Error by Day,0.11441
+Blend,2025-08-18,Bias,0.11441
+Blend,2025-08-18,Error in Busiest Half Hours,0.09897
+Blend,2025-08-18,Bias in Busiest Half Hours,0.09055
+Simple Average (4 Weeks),2025-09-15,Error by Half Hour,0.11455
+Simple Average (4 Weeks),2025-09-15,Error by Day,0.06508
+Simple Average (4 Weeks),2025-09-15,Bias,0.02399
+Simple Average (4 Weeks),2025-09-15,Error in Busiest Half Hours,0.07273
+Simple Average (4 Weeks),2025-09-15,Bias in Busiest Half Hours,0.05227
+Simple Average (6 Weeks),2025-09-15,Error by Half Hour,0.12463
+Simple Average (6 Weeks),2025-09-15,Error by Day,0.08323
+Simple Average (6 Weeks),2025-09-15,Bias,0.07015
+Simple Average (6 Weeks),2025-09-15,Error in Busiest Half Hours,0.09026
+Simple Average (6 Weeks),2025-09-15,Bias in Busiest Half Hours,0.06711
+Weekly Pattern,2025-09-15,Error by Half Hour,0.10607
+Weekly Pattern,2025-09-15,Error by Day,0.05485
+Weekly Pattern,2025-09-15,Bias,0.04849
+Weekly Pattern,2025-09-15,Error in Busiest Half Hours,0.06485
+Weekly Pattern,2025-09-15,Bias in Busiest Half Hours,0.01821
+LightGBM,2025-09-15,Error by Half Hour,0.12625
+LightGBM,2025-09-15,Error by Day,0.10126
+LightGBM,2025-09-15,Bias,0.09913
+LightGBM,2025-09-15,Error in Busiest Half Hours,0.11540
+LightGBM,2025-09-15,Bias in Busiest Half Hours,0.10969
+Blend,2025-09-15,Error by Half Hour,0.11070
+Blend,2025-09-15,Error by Day,0.07615
+Blend,2025-09-15,Bias,0.07381
+Blend,2025-09-15,Error in Busiest Half Hours,0.07823
+Blend,2025-09-15,Bias in Busiest Half Hours,0.06192
+Simple Average (4 Weeks),2025-10-13,Error by Half Hour,0.12161
+Simple Average (4 Weeks),2025-10-13,Error by Day,0.07075
+Simple Average (4 Weeks),2025-10-13,Bias,-0.03915
+Simple Average (4 Weeks),2025-10-13,Error in Busiest Half Hours,0.09184
+Simple Average (4 Weeks),2025-10-13,Bias in Busiest Half Hours,0.02545
+Simple Average (6 Weeks),2025-10-13,Error by Half Hour,0.12448
+Simple Average (6 Weeks),2025-10-13,Error by Day,0.08003
+Simple Average (6 Weeks),2025-10-13,Bias,-0.05937
+Simple Average (6 Weeks),2025-10-13,Error in Busiest Half Hours,0.08824
+Simple Average (6 Weeks),2025-10-13,Bias in Busiest Half Hours,-0.02561
+Weekly Pattern,2025-10-13,Error by Half Hour,0.12403
+Weekly Pattern,2025-10-13,Error by Day,0.08701
+Weekly Pattern,2025-10-13,Bias,-0.08668
+Weekly Pattern,2025-10-13,Error in Busiest Half Hours,0.07671
+Weekly Pattern,2025-10-13,Bias in Busiest Half Hours,-0.04963
+LightGBM,2025-10-13,Error by Half Hour,0.13005
+LightGBM,2025-10-13,Error by Day,0.10341
+LightGBM,2025-10-13,Bias,-0.10311
+LightGBM,2025-10-13,Error in Busiest Half Hours,0.08433
+LightGBM,2025-10-13,Bias in Busiest Half Hours,-0.06291
+Blend,2025-10-13,Error by Half Hour,0.12415
+Blend,2025-10-13,Error by Day,0.09489
+Blend,2025-10-13,Bias,-0.09489
+Blend,2025-10-13,Error in Busiest Half Hours,0.08100
+Blend,2025-10-13,Bias in Busiest Half Hours,-0.06090
+Simple Average (4 Weeks),2025-11-10,Error by Half Hour,0.14816
+Simple Average (4 Weeks),2025-11-10,Error by Day,0.09216
+Simple Average (4 Weeks),2025-11-10,Bias,0.04082
+Simple Average (4 Weeks),2025-11-10,Error in Busiest Half Hours,0.13166
+Simple Average (4 Weeks),2025-11-10,Bias in Busiest Half Hours,0.06487
+Simple Average (6 Weeks),2025-11-10,Error by Half Hour,0.14266
+Simple Average (6 Weeks),2025-11-10,Error by Day,0.08723
+Simple Average (6 Weeks),2025-11-10,Bias,0.03372
+Simple Average (6 Weeks),2025-11-10,Error in Busiest Half Hours,0.12563
+Simple Average (6 Weeks),2025-11-10,Bias in Busiest Half Hours,0.04808
+Weekly Pattern,2025-11-10,Error by Half Hour,0.12783
+Weekly Pattern,2025-11-10,Error by Day,0.07541
+Weekly Pattern,2025-11-10,Bias,0.06150
+Weekly Pattern,2025-11-10,Error in Busiest Half Hours,0.09569
+Weekly Pattern,2025-11-10,Bias in Busiest Half Hours,0.07904
+LightGBM,2025-11-10,Error by Half Hour,0.09745
+LightGBM,2025-11-10,Error by Day,0.04603
+LightGBM,2025-11-10,Bias,0.00814
+LightGBM,2025-11-10,Error in Busiest Half Hours,0.05980
+LightGBM,2025-11-10,Bias in Busiest Half Hours,0.01134
+Blend,2025-11-10,Error by Half Hour,0.10333
+Blend,2025-11-10,Error by Day,0.05142
+Blend,2025-11-10,Bias,0.03482
+Blend,2025-11-10,Error in Busiest Half Hours,0.06370
+Blend,2025-11-10,Bias in Busiest Half Hours,0.03754
+Simple Average (4 Weeks),2025-12-08,Error by Half Hour,0.23126
+Simple Average (4 Weeks),2025-12-08,Error by Day,0.18141
+Simple Average (4 Weeks),2025-12-08,Bias,0.16888
+Simple Average (4 Weeks),2025-12-08,Error in Busiest Half Hours,0.25160
+Simple Average (4 Weeks),2025-12-08,Bias in Busiest Half Hours,0.23620
+Simple Average (6 Weeks),2025-12-08,Error by Half Hour,0.22936
+Simple Average (6 Weeks),2025-12-08,Error by Day,0.18160
+Simple Average (6 Weeks),2025-12-08,Bias,0.17240
+Simple Average (6 Weeks),2025-12-08,Error in Busiest Half Hours,0.21431
+Simple Average (6 Weeks),2025-12-08,Bias in Busiest Half Hours,0.19431
+Weekly Pattern,2025-12-08,Error by Half Hour,0.14269
+Weekly Pattern,2025-12-08,Error by Day,0.07087
+Weekly Pattern,2025-12-08,Bias,0.03341
+Weekly Pattern,2025-12-08,Error in Busiest Half Hours,0.07258
+Weekly Pattern,2025-12-08,Bias in Busiest Half Hours,0.01679
+LightGBM,2025-12-08,Error by Half Hour,0.14288
+LightGBM,2025-12-08,Error by Day,0.10104
+LightGBM,2025-12-08,Bias,-0.01457
+LightGBM,2025-12-08,Error in Busiest Half Hours,0.08808
+LightGBM,2025-12-08,Bias in Busiest Half Hours,-0.01500
+Blend,2025-12-08,Error by Half Hour,0.12812
+Blend,2025-12-08,Error by Day,0.07898
+Blend,2025-12-08,Bias,0.00942
+Blend,2025-12-08,Error in Busiest Half Hours,0.07192
+Blend,2025-12-08,Bias in Busiest Half Hours,-0.00343
+Simple Average (4 Weeks),2026-01-05,Error by Half Hour,0.20193
+Simple Average (4 Weeks),2026-01-05,Error by Day,0.16812
+Simple Average (4 Weeks),2026-01-05,Bias,-0.12246
+Simple Average (4 Weeks),2026-01-05,Error in Busiest Half Hours,0.15354
+Simple Average (4 Weeks),2026-01-05,Bias in Busiest Half Hours,-0.02774
+Simple Average (6 Weeks),2026-01-05,Error by Half Hour,0.18660
+Simple Average (6 Weeks),2026-01-05,Error by Day,0.14932
+Simple Average (6 Weeks),2026-01-05,Bias,-0.10243
+Simple Average (6 Weeks),2026-01-05,Error in Busiest Half Hours,0.15685
+Simple Average (6 Weeks),2026-01-05,Bias in Busiest Half Hours,-0.01898
+Weekly Pattern,2026-01-05,Error by Half Hour,0.17529
+Weekly Pattern,2026-01-05,Error by Day,0.14249
+Weekly Pattern,2026-01-05,Bias,-0.13711
+Weekly Pattern,2026-01-05,Error in Busiest Half Hours,0.13587
+Weekly Pattern,2026-01-05,Bias in Busiest Half Hours,-0.12093
+LightGBM,2026-01-05,Error by Half Hour,0.13132
+LightGBM,2026-01-05,Error by Day,0.08989
+LightGBM,2026-01-05,Bias,0.01767
+LightGBM,2026-01-05,Error in Busiest Half Hours,0.07278
+LightGBM,2026-01-05,Bias in Busiest Half Hours,0.03970
+Blend,2026-01-05,Error by Half Hour,0.13217
+Blend,2026-01-05,Error by Day,0.08280
+Blend,2026-01-05,Bias,-0.05972
+Blend,2026-01-05,Error in Busiest Half Hours,0.07761
+Blend,2026-01-05,Bias in Busiest Half Hours,-0.04251
+Simple Average (4 Weeks),2026-02-02,Error by Half Hour,0.25166
+Simple Average (4 Weeks),2026-02-02,Error by Day,0.23390
+Simple Average (4 Weeks),2026-02-02,Bias,-0.21508
+Simple Average (4 Weeks),2026-02-02,Error in Busiest Half Hours,0.15922
+Simple Average (4 Weeks),2026-02-02,Bias in Busiest Half Hours,-0.05442
+Simple Average (6 Weeks),2026-02-02,Error by Half Hour,0.23498
+Simple Average (6 Weeks),2026-02-02,Error by Day,0.21793
+Simple Average (6 Weeks),2026-02-02,Bias,-0.19615
+Simple Average (6 Weeks),2026-02-02,Error in Busiest Half Hours,0.16515
+Simple Average (6 Weeks),2026-02-02,Bias in Busiest Half Hours,-0.05439
+Weekly Pattern,2026-02-02,Error by Half Hour,0.19811
+Weekly Pattern,2026-02-02,Error by Day,0.18391
+Weekly Pattern,2026-02-02,Bias,-0.17897
+Weekly Pattern,2026-02-02,Error in Busiest Half Hours,0.14990
+Weekly Pattern,2026-02-02,Bias in Busiest Half Hours,-0.09767
+LightGBM,2026-02-02,Error by Half Hour,0.17256
+LightGBM,2026-02-02,Error by Day,0.15007
+LightGBM,2026-02-02,Bias,-0.14212
+LightGBM,2026-02-02,Error in Busiest Half Hours,0.10747
+LightGBM,2026-02-02,Bias in Busiest Half Hours,-0.02150
+Blend,2026-02-02,Error by Half Hour,0.18329
+Blend,2026-02-02,Error by Day,0.16699
+Blend,2026-02-02,Bias,-0.16055
+Blend,2026-02-02,Error in Busiest Half Hours,0.12724
+Blend,2026-02-02,Bias in Busiest Half Hours,-0.06008
+Simple Average (4 Weeks),2026-03-02,Error by Half Hour,0.12073
+Simple Average (4 Weeks),2026-03-02,Error by Day,0.06926
+Simple Average (4 Weeks),2026-03-02,Bias,0.02287
+Simple Average (4 Weeks),2026-03-02,Error in Busiest Half Hours,0.07703
+Simple Average (4 Weeks),2026-03-02,Bias in Busiest Half Hours,0.01109
+Simple Average (6 Weeks),2026-03-02,Error by Half Hour,0.11174
+Simple Average (6 Weeks),2026-03-02,Error by Day,0.06211
+Simple Average (6 Weeks),2026-03-02,Bias,-0.02765
+Simple Average (6 Weeks),2026-03-02,Error in Busiest Half Hours,0.06531
+Simple Average (6 Weeks),2026-03-02,Bias in Busiest Half Hours,0.00945
+Weekly Pattern,2026-03-02,Error by Half Hour,0.09352
+Weekly Pattern,2026-03-02,Error by Day,0.03443
+Weekly Pattern,2026-03-02,Bias,0.00548
+Weekly Pattern,2026-03-02,Error in Busiest Half Hours,0.06958
+Weekly Pattern,2026-03-02,Bias in Busiest Half Hours,0.00764
+LightGBM,2026-03-02,Error by Half Hour,0.10628
+LightGBM,2026-03-02,Error by Day,0.07333
+LightGBM,2026-03-02,Bias,0.06430
+LightGBM,2026-03-02,Error in Busiest Half Hours,0.08739
+LightGBM,2026-03-02,Bias in Busiest Half Hours,0.05586
+Blend,2026-03-02,Error by Half Hour,0.09454
+Blend,2026-03-02,Error by Day,0.04999
+Blend,2026-03-02,Bias,0.03489
+Blend,2026-03-02,Error in Busiest Half Hours,0.07475
+Blend,2026-03-02,Bias in Busiest Half Hours,0.03149
+Simple Average (4 Weeks),2026-03-30,Error by Half Hour,0.12476
+Simple Average (4 Weeks),2026-03-30,Error by Day,0.08807
+Simple Average (4 Weeks),2026-03-30,Bias,0.07232
+Simple Average (4 Weeks),2026-03-30,Error in Busiest Half Hours,0.08092
+Simple Average (4 Weeks),2026-03-30,Bias in Busiest Half Hours,0.02584
+Simple Average (6 Weeks),2026-03-30,Error by Half Hour,0.12543
+Simple Average (6 Weeks),2026-03-30,Error by Day,0.09184
+Simple Average (6 Weeks),2026-03-30,Bias,0.05698
+Simple Average (6 Weeks),2026-03-30,Error in Busiest Half Hours,0.07926
+Simple Average (6 Weeks),2026-03-30,Bias in Busiest Half Hours,0.04085
+Weekly Pattern,2026-03-30,Error by Half Hour,0.10906
+Weekly Pattern,2026-03-30,Error by Day,0.06246
+Weekly Pattern,2026-03-30,Bias,0.03661
+Weekly Pattern,2026-03-30,Error in Busiest Half Hours,0.07016
+Weekly Pattern,2026-03-30,Bias in Busiest Half Hours,-0.02449
+LightGBM,2026-03-30,Error by Half Hour,0.13959
+LightGBM,2026-03-30,Error by Day,0.11192
+LightGBM,2026-03-30,Bias,0.10966
+LightGBM,2026-03-30,Error in Busiest Half Hours,0.08416
+LightGBM,2026-03-30,Bias in Busiest Half Hours,0.04394
+Blend,2026-03-30,Error by Half Hour,0.11970
+Blend,2026-03-30,Error by Day,0.08386
+Blend,2026-03-30,Bias,0.07313
+Blend,2026-03-30,Error in Busiest Half Hours,0.07212
+Blend,2026-03-30,Bias in Busiest Half Hours,0.01373
+Simple Average (4 Weeks),2026-04-27,Error by Half Hour,0.10316
+Simple Average (4 Weeks),2026-04-27,Error by Day,0.05131
+Simple Average (4 Weeks),2026-04-27,Bias,-0.03673
+Simple Average (4 Weeks),2026-04-27,Error in Busiest Half Hours,0.06668
+Simple Average (4 Weeks),2026-04-27,Bias in Busiest Half Hours,-0.00543
+Simple Average (6 Weeks),2026-04-27,Error by Half Hour,0.09489
+Simple Average (6 Weeks),2026-04-27,Error by Day,0.04250
+Simple Average (6 Weeks),2026-04-27,Bias,-0.01787
+Simple Average (6 Weeks),2026-04-27,Error in Busiest Half Hours,0.06460
+Simple Average (6 Weeks),2026-04-27,Bias in Busiest Half Hours,0.00253
+Weekly Pattern,2026-04-27,Error by Half Hour,0.10646
+Weekly Pattern,2026-04-27,Error by Day,0.06157
+Weekly Pattern,2026-04-27,Bias,-0.04710
+Weekly Pattern,2026-04-27,Error in Busiest Half Hours,0.08011
+Weekly Pattern,2026-04-27,Bias in Busiest Half Hours,-0.05654
+LightGBM,2026-04-27,Error by Half Hour,0.10505
+LightGBM,2026-04-27,Error by Day,0.06976
+LightGBM,2026-04-27,Bias,0.06100
+LightGBM,2026-04-27,Error in Busiest Half Hours,0.07955
+LightGBM,2026-04-27,Bias in Busiest Half Hours,0.06352
+Blend,2026-04-27,Error by Half Hour,0.09274
+Blend,2026-04-27,Error by Day,0.04203
+Blend,2026-04-27,Bias,0.00695
+Blend,2026-04-27,Error in Busiest Half Hours,0.06431
+Blend,2026-04-27,Bias in Busiest Half Hours,0.00305
+Simple Average (4 Weeks),2026-05-25,Error by Half Hour,0.14966
+Simple Average (4 Weeks),2026-05-25,Error by Day,0.09638
+Simple Average (4 Weeks),2026-05-25,Bias,-0.01646
+Simple Average (4 Weeks),2026-05-25,Error in Busiest Half Hours,0.15004
+Simple Average (4 Weeks),2026-05-25,Bias in Busiest Half Hours,0.09608
+Simple Average (6 Weeks),2026-05-25,Error by Half Hour,0.15284
+Simple Average (6 Weeks),2026-05-25,Error by Day,0.10307
+Simple Average (6 Weeks),2026-05-25,Bias,-0.02850
+Simple Average (6 Weeks),2026-05-25,Error in Busiest Half Hours,0.15967
+Simple Average (6 Weeks),2026-05-25,Bias in Busiest Half Hours,0.10810
+Weekly Pattern,2026-05-25,Error by Half Hour,0.13587
+Weekly Pattern,2026-05-25,Error by Day,0.08746
+Weekly Pattern,2026-05-25,Bias,-0.08299
+Weekly Pattern,2026-05-25,Error in Busiest Half Hours,0.08654
+Weekly Pattern,2026-05-25,Bias in Busiest Half Hours,-0.00480
+LightGBM,2026-05-25,Error by Half Hour,0.11765
+LightGBM,2026-05-25,Error by Day,0.06419
+LightGBM,2026-05-25,Bias,-0.02285
+LightGBM,2026-05-25,Error in Busiest Half Hours,0.10501
+LightGBM,2026-05-25,Bias in Busiest Half Hours,0.06855
+Blend,2026-05-25,Error by Half Hour,0.12319
+Blend,2026-05-25,Error by Day,0.07225
+Blend,2026-05-25,Bias,-0.05292
+Blend,2026-05-25,Error in Busiest Half Hours,0.09286
+Blend,2026-05-25,Bias in Busiest Half Hours,0.02935
+Simple Average (4 Weeks),2026-06-22,Error by Half Hour,0.13847
+Simple Average (4 Weeks),2026-06-22,Error by Day,0.09149
+Simple Average (4 Weeks),2026-06-22,Bias,0.04803
+Simple Average (4 Weeks),2026-06-22,Error in Busiest Half Hours,0.09542
+Simple Average (4 Weeks),2026-06-22,Bias in Busiest Half Hours,0.05848
+Simple Average (6 Weeks),2026-06-22,Error by Half Hour,0.11964
+Simple Average (6 Weeks),2026-06-22,Error by Day,0.07033
+Simple Average (6 Weeks),2026-06-22,Bias,0.03016
+Simple Average (6 Weeks),2026-06-22,Error in Busiest Half Hours,0.07610
+Simple Average (6 Weeks),2026-06-22,Bias in Busiest Half Hours,0.01631
+Weekly Pattern,2026-06-22,Error by Half Hour,0.14090
+Weekly Pattern,2026-06-22,Error by Day,0.10990
+Weekly Pattern,2026-06-22,Bias,0.06707
+Weekly Pattern,2026-06-22,Error in Busiest Half Hours,0.07555
+Weekly Pattern,2026-06-22,Bias in Busiest Half Hours,0.05517
+LightGBM,2026-06-22,Error by Half Hour,0.13533
+LightGBM,2026-06-22,Error by Day,0.09862
+LightGBM,2026-06-22,Bias,0.05383
+LightGBM,2026-06-22,Error in Busiest Half Hours,0.07776
+LightGBM,2026-06-22,Bias in Busiest Half Hours,0.04677
+Blend,2026-06-22,Error by Half Hour,0.13595
+Blend,2026-06-22,Error by Day,0.10426
+Blend,2026-06-22,Bias,0.06045
+Blend,2026-06-22,Error in Busiest Half Hours,0.07511
+Blend,2026-06-22,Bias in Busiest Half Hours,0.04873
+Simple Average (4 Weeks),2026-07-20,Error by Half Hour,0.13354
+Simple Average (4 Weeks),2026-07-20,Error by Day,0.10107
+Simple Average (4 Weeks),2026-07-20,Bias,0.10107
+Simple Average (4 Weeks),2026-07-20,Error in Busiest Half Hours,0.09392
+Simple Average (4 Weeks),2026-07-20,Bias in Busiest Half Hours,0.08396
+Simple Average (6 Weeks),2026-07-20,Error by Half Hour,0.15046
+Simple Average (6 Weeks),2026-07-20,Error by Day,0.12802
+Simple Average (6 Weeks),2026-07-20,Bias,0.12802
+Simple Average (6 Weeks),2026-07-20,Error in Busiest Half Hours,0.10665
+Simple Average (6 Weeks),2026-07-20,Bias in Busiest Half Hours,0.09757
+Weekly Pattern,2026-07-20,Error by Half Hour,0.15269
+Weekly Pattern,2026-07-20,Error by Day,0.13314
+Weekly Pattern,2026-07-20,Bias,0.13314
+Weekly Pattern,2026-07-20,Error in Busiest Half Hours,0.09735
+Weekly Pattern,2026-07-20,Bias in Busiest Half Hours,0.08617
+LightGBM,2026-07-20,Error by Half Hour,0.12007
+LightGBM,2026-07-20,Error by Day,0.07591
+LightGBM,2026-07-20,Bias,0.01435
+LightGBM,2026-07-20,Error in Busiest Half Hours,0.07890
+LightGBM,2026-07-20,Bias in Busiest Half Hours,0.01982
+Blend,2026-07-20,Error by Half Hour,0.12164
+Blend,2026-07-20,Error by Day,0.07567
+Blend,2026-07-20,Bias,0.07374
+Blend,2026-07-20,Error in Busiest Half Hours,0.07777
+Blend,2026-07-20,Bias in Busiest Half Hours,0.04221
+Simple Average (4 Weeks),2026-08-17,Error by Half Hour,0.11764
+Simple Average (4 Weeks),2026-08-17,Error by Day,0.05875
+Simple Average (4 Weeks),2026-08-17,Bias,-0.01271
+Simple Average (4 Weeks),2026-08-17,Error in Busiest Half Hours,0.11462
+Simple Average (4 Weeks),2026-08-17,Bias in Busiest Half Hours,0.03071
+Simple Average (6 Weeks),2026-08-17,Error by Half Hour,0.11462
+Simple Average (6 Weeks),2026-08-17,Error by Day,0.05724
+Simple Average (6 Weeks),2026-08-17,Bias,0.02362
+Simple Average (6 Weeks),2026-08-17,Error in Busiest Half Hours,0.10864
+Simple Average (6 Weeks),2026-08-17,Bias in Busiest Half Hours,0.04556
+Weekly Pattern,2026-08-17,Error by Half Hour,0.13454
+Weekly Pattern,2026-08-17,Error by Day,0.09495
+Weekly Pattern,2026-08-17,Bias,-0.08340
+Weekly Pattern,2026-08-17,Error in Busiest Half Hours,0.11523
+Weekly Pattern,2026-08-17,Bias in Busiest Half Hours,-0.10885
+LightGBM,2026-08-17,Error by Half Hour,0.15613
+LightGBM,2026-08-17,Error by Day,0.13596
+LightGBM,2026-08-17,Bias,-0.13596
+LightGBM,2026-08-17,Error in Busiest Half Hours,0.13084
+LightGBM,2026-08-17,Bias in Busiest Half Hours,-0.12669
+Blend,2026-08-17,Error by Half Hour,0.14125
+Blend,2026-08-17,Error by Day,0.11308
+Blend,2026-08-17,Bias,-0.10968
+Blend,2026-08-17,Error in Busiest Half Hours,0.12492
+Blend,2026-08-17,Bias in Busiest Half Hours,-0.11970
+Simple Average (4 Weeks),2026-09-14,Error by Half Hour,0.09007
+Simple Average (4 Weeks),2026-09-14,Error by Day,0.03190
+Simple Average (4 Weeks),2026-09-14,Bias,-0.00017
+Simple Average (4 Weeks),2026-09-14,Error in Busiest Half Hours,0.06164
+Simple Average (4 Weeks),2026-09-14,Bias in Busiest Half Hours,0.03026
+Simple Average (6 Weeks),2026-09-14,Error by Half Hour,0.08755
+Simple Average (6 Weeks),2026-09-14,Error by Day,0.03073
+Simple Average (6 Weeks),2026-09-14,Bias,-0.01012
+Simple Average (6 Weeks),2026-09-14,Error in Busiest Half Hours,0.05865
+Simple Average (6 Weeks),2026-09-14,Bias in Busiest Half Hours,0.02038
+Weekly Pattern,2026-09-14,Error by Half Hour,0.09021
+Weekly Pattern,2026-09-14,Error by Day,0.03959
+Weekly Pattern,2026-09-14,Bias,-0.02698
+Weekly Pattern,2026-09-14,Error in Busiest Half Hours,0.06043
+Weekly Pattern,2026-09-14,Bias in Busiest Half Hours,-0.02485
+LightGBM,2026-09-14,Error by Half Hour,0.09316
+LightGBM,2026-09-14,Error by Day,0.05222
+LightGBM,2026-09-14,Bias,-0.05011
+LightGBM,2026-09-14,Error in Busiest Half Hours,0.05577
+LightGBM,2026-09-14,Bias in Busiest Half Hours,-0.01012
+Blend,2026-09-14,Error by Half Hour,0.08901
+Blend,2026-09-14,Error by Day,0.04337
+Blend,2026-09-14,Bias,-0.03855
+Blend,2026-09-14,Error in Busiest Half Hours,0.05831
+Blend,2026-09-14,Bias in Busiest Half Hours,-0.01930
+Simple Average (4 Weeks),2026-10-12,Error by Half Hour,0.12672
+Simple Average (4 Weeks),2026-10-12,Error by Day,0.06999
+Simple Average (4 Weeks),2026-10-12,Bias,0.02211
+Simple Average (4 Weeks),2026-10-12,Error in Busiest Half Hours,0.08601
+Simple Average (4 Weeks),2026-10-12,Bias in Busiest Half Hours,0.02511
+Simple Average (6 Weeks),2026-10-12,Error by Half Hour,0.11743
+Simple Average (6 Weeks),2026-10-12,Error by Day,0.06283
+Simple Average (6 Weeks),2026-10-12,Bias,0.01764
+Simple Average (6 Weeks),2026-10-12,Error in Busiest Half Hours,0.10321
+Simple Average (6 Weeks),2026-10-12,Bias in Busiest Half Hours,0.01348
+Weekly Pattern,2026-10-12,Error by Half Hour,0.10342
+Weekly Pattern,2026-10-12,Error by Day,0.04238
+Weekly Pattern,2026-10-12,Bias,-0.02930
+Weekly Pattern,2026-10-12,Error in Busiest Half Hours,0.08889
+Weekly Pattern,2026-10-12,Bias in Busiest Half Hours,-0.07440
+LightGBM,2026-10-12,Error by Half Hour,0.09095
+LightGBM,2026-10-12,Error by Day,0.04530
+LightGBM,2026-10-12,Bias,0.01285
+LightGBM,2026-10-12,Error in Busiest Half Hours,0.06230
+LightGBM,2026-10-12,Bias in Busiest Half Hours,-0.02433
+Blend,2026-10-12,Error by Half Hour,0.09264
+Blend,2026-10-12,Error by Day,0.03634
+Blend,2026-10-12,Bias,-0.00822
+Blend,2026-10-12,Error in Busiest Half Hours,0.07337
+Blend,2026-10-12,Bias in Busiest Half Hours,-0.05024
+Simple Average (4 Weeks),2026-11-09,Error by Half Hour,0.14377
+Simple Average (4 Weeks),2026-11-09,Error by Day,0.09550
+Simple Average (4 Weeks),2026-11-09,Bias,0.05761
+Simple Average (4 Weeks),2026-11-09,Error in Busiest Half Hours,0.13717
+Simple Average (4 Weeks),2026-11-09,Bias in Busiest Half Hours,0.06975
+Simple Average (6 Weeks),2026-11-09,Error by Half Hour,0.13911
+Simple Average (6 Weeks),2026-11-09,Error by Day,0.09197
+Simple Average (6 Weeks),2026-11-09,Bias,0.05901
+Simple Average (6 Weeks),2026-11-09,Error in Busiest Half Hours,0.11529
+Simple Average (6 Weeks),2026-11-09,Bias in Busiest Half Hours,0.04288
+Weekly Pattern,2026-11-09,Error by Half Hour,0.10885
+Weekly Pattern,2026-11-09,Error by Day,0.05182
+Weekly Pattern,2026-11-09,Bias,0.01616
+Weekly Pattern,2026-11-09,Error in Busiest Half Hours,0.06496
+Weekly Pattern,2026-11-09,Bias in Busiest Half Hours,0.00388
+LightGBM,2026-11-09,Error by Half Hour,0.09437
+LightGBM,2026-11-09,Error by Day,0.03905
+LightGBM,2026-11-09,Bias,0.02257
+LightGBM,2026-11-09,Error in Busiest Half Hours,0.05508
+LightGBM,2026-11-09,Bias in Busiest Half Hours,0.01124
+Blend,2026-11-09,Error by Half Hour,0.09701
+Blend,2026-11-09,Error by Day,0.04019
+Blend,2026-11-09,Bias,0.01936
+Blend,2026-11-09,Error in Busiest Half Hours,0.05547
+Blend,2026-11-09,Bias in Busiest Half Hours,0.00003

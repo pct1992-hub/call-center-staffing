@@ -1,0 +1,7 @@
+project:
+  title: "Call Center Staffing"
+  render:
+    - report/report.qmd
+    - report/summary.qmd
+  post-render:
+    - report/trim_icons.py

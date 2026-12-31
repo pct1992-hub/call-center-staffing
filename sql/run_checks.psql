@@ -1,0 +1,41 @@
+-- Run steps 4 to 18 in order and save each result in sql/results.
+-- Author: Peter Thompson
+-- Run in pgAdmin's PSQL Tool, connected to call_staffing, from the project folder.
+\set ON_ERROR_STOP on
+\pset pager off
+\pset footer off
+\pset format csv
+\o sql/results/04_check_load.csv
+\i sql/04_check_load.sql
+\o sql/results/05_create_clean_tables.csv
+\i sql/05_create_clean_tables.sql
+\o sql/results/06_find_gaps.csv
+\i sql/06_find_gaps.sql
+\o sql/results/07_check_undercount.csv
+\i sql/07_check_undercount.sql
+\o sql/results/08_check_non_customer_rows.csv
+\i sql/08_check_non_customer_rows.sql
+\o sql/results/09_check_rows_per_call.csv
+\i sql/09_check_rows_per_call.sql
+\o sql/results/10_check_bunched_times.csv
+\i sql/10_check_bunched_times.sql
+\o sql/results/11_find_pay.csv
+\i sql/11_find_pay.sql
+\o sql/results/12_pattern_by_hour_and_weekday.csv
+\i sql/12_pattern_by_hour_and_weekday.sql
+\o sql/results/13_pattern_by_weekday.csv
+\i sql/13_pattern_by_weekday.sql
+\o sql/results/14_pattern_by_month.csv
+\i sql/14_pattern_by_month.sql
+\o sql/results/15_busiest_days.csv
+\i sql/15_busiest_days.sql
+\o sql/results/16_what_drove_the_busiest_days.csv
+\i sql/16_what_drove_the_busiest_days.sql
+\o sql/results/17_check_evening_jump.csv
+\i sql/17_check_evening_jump.sql
+\o sql/results/18_compare_paid_hours_with_calls.csv
+\i sql/18_compare_paid_hours_with_calls.sql
+\o
+\pset format aligned
+\i sql/04_check_load.sql
+\echo Finished steps 4 to 18.

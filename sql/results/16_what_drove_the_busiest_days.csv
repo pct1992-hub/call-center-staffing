@@ -1,0 +1,24 @@
+call_date,day_total,largest_increases
+2023-11-06,18425,Property Tax Bill Assistance (501 vs 94); Election Day (385 vs 0); Elections and Voting (412 vs 29); Property Tax Bill (529 vs 182); Property Tax Payment Assistance (413 vs 97)
+2023-09-05,18411,Labor Day (147 vs 2); Birth Certificate Order (270 vs 169); Parking Ticket or Camera Violation Assistance (329 vs 232); Parking Ticket or Camera Violation Status (540 vs 443); School Calendar and Closures (110 vs 16)
+2023-07-05,18004,Fireworks Complaint (421 vs 5); HEAP Cooling Assistance (468 vs 126); Independence Day (183 vs 0); Noise from Street or Sidewalk (182 vs 21); Apartment Maintenance Complaint (574 vs 452)
+2023-07-31,17724,Curbside Composting (180 vs 63); Jail System Complaint (227 vs 149); Bulk Item Disposal (275 vs 212); Legal Assistance (195 vs 136); Housing Court for Tenants and Landlords (203 vs 148)
+2023-06-20,17702,Property Tax Bill (317 vs 188); Property Tax Payment (266 vs 140); Property Tax Bill Assistance (226 vs 107); Senior Citizen Homeowners' Exemption (SCHE) Renewal (213 vs 108); Juneteenth (75 vs 0)
+2023-09-12,17440,Birth Certificate Order (243 vs 144); Illegal Parking (383 vs 322); Parking Ticket or Camera Violation Assistance (287 vs 233); SNAP (Food Stamps) (184 vs 138); Jail System Complaint (208 vs 169)
+2024-11-04,17431,Election Day (530 vs 0); Elections and Voting (587 vs 100); Heat or Hot Water Complaint in a Residential Building (818 vs 532); Lead in Drinking Water (329 vs 78); Voter Registration (260 vs 53)
+2023-06-12,17423,Property Tax Bill (491 vs 166); Senior Citizen Homeowners' Exemption (SCHE) Renewal (285 vs 81); Property Tax Bill Assistance (251 vs 76); Property Tax Payment (270 vs 127); Senior Citizen Homeowners' Exemption (SCHE) (154 vs 60)
+2023-07-17,17382,Property Tax Payment (313 vs 169); HEAP Cooling Assistance (269 vs 136); Birth Certificate Order (350 vs 239); Property Tax Payment Assistance (231 vs 128); Parking Ticket or Camera Violation Status (558 vs 465)
+2024-06-17,17109,HEAP Cooling Assistance (318 vs 193); School Calendar and Closures (146 vs 26); Noise from Neighbor (259 vs 153); Alternate Side Parking and Street Cleaning (121 vs 20); Property Tax Bill (383 vs 287)
+call_date,weekday,inquiries,usual,pct_above_usual,top_topics
+2022-01-30,Sunday,6060,3941,54,"Trash, Recycling, and Compost Collection (704); School Calendar and Closures (369); Snow (339)"
+2026-01-25,Sunday,7828,5372,46,Snow (1192); Heat or Hot Water Complaint in a Residential Building (577); Snow or Ice on Street or Highway (547)
+2026-02-22,Sunday,7986,5691,40,Snow (1904); Homeless Outreach Assistance (577); Noise from Neighbor (231)
+2025-03-30,Sunday,6850,4936,39,"Trash, Recycling, and Compost Bins (816); Curbside Composting (660); Noise from Neighbor (330)"
+2023-02-04,Saturday,6988,5096,37,Heat or Hot Water Complaint in a Residential Building (1208); Apartment Maintenance Complaint (406); Blocked Driveway (215)
+2023-01-23,Monday,14296,10942,31,Parking Ticket or Camera Violation Status (762); Parking Ticket or Camera Violation Assistance (396); Apartment Maintenance Complaint (376)
+2022-05-01,Sunday,4903,3775,30,"Street, Highway, Bridge, and Tunnel Closures (264); Trash, Recycling, and Compost Collection (241); Illegal Parking (198)"
+2024-12-22,Sunday,6700,5216,28,Heat or Hot Water Complaint in a Residential Building (1642); Noise from Neighbor (290); Apartment Maintenance Complaint (287)
+2025-11-02,Sunday,6204,4876,27,Heat or Hot Water Complaint in a Residential Building (585); Noise from Neighbor (250); New York City Marathon (234)
+2026-07-02,Thursday,14842,11708,27,"Fire Hydrant Complaint (1255); No Water, Low Water Pressure, or Water Temperature Complaint (554); Essential Plan Cooling Program (425)"
+2024-01-22,Monday,15694,12417,26,Heat or Hot Water Complaint in a Residential Building (667); Parking Ticket or Camera Violation Status (602); Apartment Maintenance Complaint (514)
+2025-03-29,Saturday,7084,5630,26,"Trash, Recycling, and Compost Bins (857); Curbside Composting (619); Noise from Neighbor (251)"

@@ -1,0 +1,226 @@
+---
+title: "How Many People Should Answer the Phone?"
+subtitle: "Call Center Staffing and Labor Budget"
+author: "Peter Thompson"
+date: 2026-12-30
+date-format: "MMMM D, YYYY"
+jupyter: python3
+tbl-colwidths: false
+execute:
+  echo: false
+  warning: false
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-title: "Contents"
+    theme: cosmo
+    fig-responsive: true
+    format-links: false
+  typst:
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 0.9in
+    fontsize: 10.5pt
+    mainfont: "Segoe UI"
+    fig-pos: "H"
+    include-before-body:
+      - text: |
+          #show figure: set block(breakable: false)
+          #show table: set text(size: 9pt, hyphenate: false)
+          #show table: set par(justify: false)
+          #show link: set text(fill: rgb("#1f5fae"))
+---
+
+```{python}
+import sys
+sys.path.insert(0, ".")
+import pandas as pd
+from facts import *
+
+def table(d):
+    text = [d[c].astype(str).str.contains("[A-Za-z]").any() for c in d.columns]
+    return Markdown(d.to_markdown(index=False, disable_numparse=True, colalign=["left" if t else "right" for t in text]))
+best = "Blend"
+plan = stress.loc["Plan"]
+```
+
+## Summary
+
+This project uses New York City's public 311 call data to forecast calls by the half hour, work out how many people are needed to answer them, build the shifts, and turn the result into a yearly budget.
+
+**A call center like this one would need `{python} f"{Z['people']}"` people on the schedule for January 11 to February 7, 2027, and `{python} f"{Y['positions']}"` positions over a full year, at a cost of about `{python} mil(Y['total'])`, or `{python} f"${Y['cost_per_call']:.2f}"` a call.** Needed means needed to answer 80% of calls within 30 seconds. The result assumes six-minute calls, 30% of paid time off the phone, benefits at 50% of pay, and overtime at 1.5 times pay. Those four numbers are assumptions, not measured city figures.
+
+- **When people work matters as much as how many there are.** With the same `{python} f"{Z['people']}"` people, three fixed shifts would answer `{python} pct(simple.iloc[2, 3])` of calls in time instead of `{python} pct(simple.iloc[0, 3])`. Covering every half hour that way would take `{python} f"{simple.iloc[2, 0]:.0f}"` people.
+- **Better service costs more with each step.** Going from 80% to 90% adds about `{python} mil(curve.loc[0.9, 'Annual Cost'] - curve.loc[0.8, 'Annual Cost'], 2)` a year. Dropping from 80% to 70% saves about `{python} mil(curve.loc[0.8, 'Annual Cost'] - curve.loc[0.7, 'Annual Cost'], 2)`.
+- **Call length matters most.** Each extra minute adds about `{python} mil(matters.loc['Call Length', 'Higher'])` a year, so a real call center should measure this first.
+- **4 p.m. to 8 p.m. is the riskiest part of the day.** When forecasts miss, the schedule has the least room to spare in those hours.
+
+`{python} link("app", "Open the Staffing and Budget Planner", "**Staffing and Budget Planner:** the live link goes here once the app is online.")` Change the call volume, call length, service target, pay, and more, and see the new schedule and cost. If the app is asleep, click the button to wake it and wait about a minute.
+
+`{python} link("dashboard", "Open the Call Demand Watch dashboard", "**Call Demand Watch dashboard:** the live link goes here once it is on Tableau Public.")` See when people call, what drives surges, and how the forecast compares with actual counts.
+
+![The Staffing and Budget Planner](../outputs/app_screenshot.png){#fig-app fig-alt="The planner's first page, with the assumptions on the left and the schedule results on the right."}
+
+This is an independent project. NYC 311 did not review it or take part, and the results do not show how 311 is staffed or how well it is run.
+
+## Recommendation
+
+1. **Staffing level.** Budget for `{python} f"{Y['positions']}"` positions and use overtime in the busier months. Hiring enough people for the busiest month would take `{python} f"{Y['hire_for_busiest_month']['positions']}"` positions and cost about `{python} mil(Y['hire_for_busiest_month']['total'] - Y['total'])` more.
+2. **Shifts.** Start with shifts that begin on the hour. They need `{python} f"{simple.iloc[1, 0]:.0f}"` people in the forecast weeks instead of `{python} f"{Z['people']}"`, but they are far simpler to run than the lowest-cost plan, which uses `{python} f"{Z['shift_starts']}"` different start times.
+3. **Hours to protect.** Keep training, meetings, and planned leave out of 4 p.m. to 8 p.m. on weekdays. If extra hours are available, add them there first.
+4. **First steps in a surge.** Work through these in order:
+    - Move training and meetings to another week. Cutting time off the phone from 30% to 25% adds about `{python} pct(0.75 / 0.70 - 1)` more phone time at no extra pay.
+    - Put a recorded message about the main topic at the start of the call. On February 22, 2026, a snow day, one topic made up `{python} pct(surges.loc['2026-02-22', 'Extra Inquiries on That Topic'] / (surges.loc['2026-02-22', 'Inquiries'] - surges.loc['2026-02-22', 'Usual Inquiries']))` of the extra inquiries.
+    - Offer overtime. If calls rise 15% for a full week, the normal schedule would still answer about `{python} pct(scen.loc['Cold Snap: 15% More Calls', 'Service with the Current Schedule'])` in time. A larger surge needs extra people.
+
+This project did not test how well a recorded message works. It is a reasonable first step, not a proven one.
+
+## The Data
+
+The main source is the city's [311 Call Center Inquiry](https://data.cityofnewyork.us/d/wewp-mm3p) file, which lists inquiries handled by agents. The project uses `{python} f"{half.inquiries.sum():,}"` inquiries from January 1, 2022 to December 28, 2026, counted by half hour. The counts were loaded into PostgreSQL and matched the source totals.
+
+Checking the file turned up four things that shaped the work:
+
+- **The file misses some calls.** The city says so. The city also reported 161,000 more high-volume calls in January to March 2026 than a year earlier, while the file shows about 53,000 fewer inquiries. So the file may understate surges.
+- **An inquiry is not a call.** One caller can ask about several topics. Rows from one call appear to share the same time, to the second. On that basis there are about 1.25 inquiries per call, so inquiries are divided by 1.25 before staffing.
+- **The file has breaks.** On 16 days it stops or nearly stops for part of the day. Those half hours are treated as missing, not as zero calls.
+- **There are no call lengths.** Six minutes is a citywide average that [amNY reported](https://www.amny.com/news/nyc-311-non-emergency-hotline-service-request/) on December 28, 2026. The article doesn't say whether it includes work after the call.
+
+The city also reports 16.6 million calls to 311 for fiscal 2026. That is a different measure. The file holds `{python} "3.67 million"` inquiries for the same year. The city says recorded messages resolve some calls, but it doesn't publish the split, so the two numbers are never mixed here.
+
+## What Drives Surges
+
+![Ten Biggest Surges since 2022](../outputs/chart_surges.png){#fig-surges fig-alt="Bar chart of the ten largest daily increases over the usual level, led by January 30, 2022 at 54 percent."}
+
+Most of the biggest surges fell on weekends, partly because the usual weekend level is low. On the `{python} f"{weather.loc['Low of 15°F or Less', 'Days']:.0f}"` days since 2022 with a low of 15°F or less, inquiries averaged `{python} pct(weather.loc['Low of 15°F or Less', 'Average Change from Usual'])` above usual. On the `{python} f"{weather.loc['High of 93°F or More', 'Days']:.0f}"` days at 93°F or more, they averaged `{python} pct(weather.loc['High of 93°F or More', 'Average Change from Usual'])` above. Only `{python} f"{weather.loc['Four Inches of Snow or More', 'Days']:.0f}"` days had four inches of snow or more, too few to draw a firm conclusion. These are patterns, not proof of cause.
+
+## Forecast
+
+### How Well It Did on Past Periods
+
+![Average Error by Forecasting Method in 2026](../outputs/chart_errors.png){#fig-errors fig-alt="Bar chart comparing five forecasting methods. The blend has the smallest error."}
+
+The forecast was tested on 25 past four-week periods. Each test used only the counts available 14 days before the period started, as a real scheduler would. Five methods were compared:
+
+- **Simple averages:** the same half hour and weekday over the last four or six weeks.
+- **Weekly pattern:** a standard method, Holt-Winters, that follows the level and weekly pattern of daily totals, with an adjustment for holidays.
+- **LightGBM:** a machine learning model that uses the calendar and recent counts.
+- **Blend:** the plain average of the weekly pattern and LightGBM.
+
+The blend was chosen on the 2025 results, then checked on 2026, which played no part in the choice. In 2026 its average error was `{python} pct(back[2026, best, 'Error by Half Hour'], 1)` by half hour and `{python} pct(back[2026, best, 'Error by Day'], 1)` by day, against `{python} pct(back[2026, 'Simple Average (6 Weeks)', 'Error by Half Hour'], 1)` and `{python} pct(back[2026, 'Simple Average (6 Weeks)', 'Error by Day'], 1)` for the better simple average. In the busiest half hours it was `{python} pct(back[2026, best, 'Error in Busiest Half Hours'], 1)`. Its totals ran `{python} pct(-back[2026, best, 'Bias'], 1)` low on average.
+
+![Forecast and Actual Inquiries on a Typical Test Day](../outputs/chart_test_day.png){#fig-day fig-alt="Line chart of forecast and actual inquiries by half hour on April 16, 2026, with the forecast range."}
+
+Each half hour also has a range meant to hold the actual count 80% of the time. In the 2026 tests it held `{python} pct(ranges[2026])`, so the range is slightly too narrow.
+
+### The Saved Forecast
+
+The forecast for January 11 to February 7, 2027 totals `{python} f"{daily.sum():,.0f}"` inquiries, or `{python} f"{daily.mean():,.0f}"` a day. The busiest day is Monday, February 1, at `{python} f"{daily['2027-02-01']:,.0f}"`. Martin Luther King Jr. Day, January 18, is much lower at `{python} f"{daily['2027-01-18']:,.0f}"`. The forecast was made on December 30, 2026, using counts through December 28. It is saved with its date and will not be edited, so anyone can score it after February 7.
+
+## From Calls to People
+
+![People Needed at Work by Half Hour and Weekday](../outputs/chart_heatmap.png){#fig-heatmap fig-alt="Heatmap of people needed by half hour and weekday. Weekdays from 9 a.m. to 5 p.m. are darkest."}
+
+Erlang C, a standard formula for waiting lines, estimates how many callers will wait, given the number of calls, their length, and the people answering. For each half hour, it gives the fewest people who can answer 80% of calls in 30 seconds.
+
+At the busiest time, Mondays from 10 a.m. to 11 a.m., that is `{python} f"{Z['peak_on_phone']}"` people on the phone. People also spend paid time on breaks, training, leave, and meetings. If that is 30% of paid time, `{python} f"{Z['peak_scheduled']}"` people must be scheduled. The quietest half hour needs `{python} f"{Z['lowest_scheduled']}"`.
+
+### Callers Who Hang Up
+
+Erlang C assumes that nobody hangs up, which makes it cautious. Erlang A is a version that lets callers give up. If callers wait three minutes on average, it needs `{python} pct(1 - Z['erlang_a_hours_on_phone'] / Z['erlang_c_hours_on_phone'])` fewer hours on the phone to meet the same target, but about `{python} pct(Z['erlang_a_hang_up'])` of callers would hang up. This project uses Erlang C to set the number of people and Erlang A to estimate the service they would give.
+
+### Does It Match the City's Results?
+
+Partly. The city answered 75% of calls within 30 seconds in fiscal 2026, and payroll data shows 393,393 paid hours for its call center representatives. At six minutes a call and 30% off the phone, the model needs `{python} f"{city[0.75, 6.0, 0.3]:.2f}"` times those hours to reach 75%. It comes close at five minutes and 30% (`{python} f"{city[0.75, 5.0, 0.3]:.2f}"` times), or at five and a half minutes and 20% (`{python} f"{city[0.75, 5.5, 0.2]:.2f}"` times).
+
+There are several possible reasons. An outside company takes some of the city's overflow calls, the average call may be shorter than six minutes, or less paid time may be spent off the phone. The public data can't settle which one it is.
+
+## The Schedule
+
+![People Needed and Scheduled on Monday and Saturday](../outputs/chart_coverage.png){#fig-coverage fig-alt="Two charts of people needed and scheduled by half hour. The schedule follows the need closely on both days."}
+
+Shifts are eight hours on site with a one-hour unpaid meal, five days a week, with two days off in a row. A solver searched for the fewest paid hours that cover every half hour of the average forecast week. The answer uses `{python} f"{Z['hours_scheduled']:,.0f}"` paid hours a week to cover `{python} f"{Z['hours_needed']:,.0f}"` hours of need, a gap of `{python} pct(Z['hours_scheduled'] / Z['hours_needed'] - 1, 1)`. It is within `{python} pct(Z['people'] / Z['floor_people'] - 1, 1)` of the lowest number possible under these rules.
+
+```{python}
+#| label: tbl-simple
+#| tbl-cap: "Lowest-Cost Shifts Compared with Simpler Schedules"
+t = simple.reset_index()
+table(pd.DataFrame({"Schedule": t["Schedule"], "People to Cover Every Half Hour": t.iloc[:, 1].map("{:.0f}".format),
+                    f"Calls Answered in Time with {Z['people']} People": t.iloc[:, 4].map("{:.0%}".format), f"Callers Who Hang Up with {Z['people']} People": t.iloc[:, 5].map("{:.0%}".format)}))
+```
+
+The last two columns give every schedule the same `{python} f"{Z['people']}"` people, so they show what better timing alone is worth.
+
+### What Happens When the Forecast Is Wrong
+
+If the forecast were exactly right, this schedule would answer about `{python} pct(Z['expected_share'])` of calls in time. That is above the 80% target because some callers hang up, people come in whole numbers, and shifts overlap.
+
+Forecasts are never exactly right. The schedule was simulated call by call against the forecast errors from 100 past weeks. It answered `{python} pct(plan['Share Answered in Time'])` of calls in time overall and met 80% in `{python} f"{plan['Weeks That Meet 80%'] * 100:.0f}"` of the 100 weeks. The worst week reached `{python} pct(plan['Worst Week'])` and the worst day `{python} pct(plan['Worst Day'])`. Three of the four worst weeks were in January and February 2026, during or just after the snowstorms of January 25 and February 22.
+
+![Calls Answered in Time by Hour of the Day](../outputs/chart_risk.png){#fig-risk fig-alt="Bar chart of the share of calls answered in time by hour. The lowest hours are 4 p.m. to 8 p.m."}
+
+From 4 p.m. to 8 p.m., `{python} pct(served(16, 20))` of calls were answered in time, against `{python} pct(served(9, 16))` from 9 a.m. to 4 p.m. Calls fall quickly in those hours and day shifts are ending, so a small timing miss leaves the phones short.
+
+Staffing `{python} f"{stress.loc['Leaner', 'People']:.0f}"` people instead would still answer `{python} pct(stress.loc['Leaner', 'Share Answered in Time'])` overall, but it would meet the target in only `{python} f"{stress.loc['Leaner', 'Weeks That Meet 80%'] * 100:.0f}"` of the 100 weeks.
+
+## The Budget
+
+![Annual Budget by Month](../outputs/chart_budget.png){#fig-budget fig-alt="Stacked bar chart of base pay, benefits, and overtime by month."}
+
+The budget year follows the call pattern of 2026, about `{python} f"{Y['calls'] / 1e6:.2f}"` million calls. Pay is $25.76 an hour, the median for the city's call center representatives in the [Citywide Payroll Data](https://data.cityofnewyork.us/d/k397-673e). In `{python} f"{(months['people_needed'] > Z['people']).sum()}"` of the 12 months, the need is higher than in the forecast weeks, so the year takes `{python} f"{Y['positions']}"` positions instead of `{python} f"{Z['people']}"`.
+
+```{python}
+#| label: tbl-budget
+#| tbl-cap: "Annual Budget"
+rows = [("Base Pay", Y["base_pay"]), ("Benefits, 50% of Pay", Y["benefits"]), ("Overtime, 1.5 Times Pay", Y["overtime"]), ("Total", Y["total"])]
+table(pd.DataFrame([{"Item": k, "Annual Cost": f"${v:,.0f}", "Cost per Call": f"${v / Y['calls']:.2f}"} for k, v in rows]))
+```
+
+The budget covers representatives only. It leaves out supervisors, hiring, training, phones, and space.
+
+### The Cost of Better Service
+
+![Annual Cost by Service Target](../outputs/chart_cost_curve.png){#fig-curve fig-alt="Line chart of annual cost by service target, rising from 18.7 million dollars at 60 percent to 21.3 million dollars at 95 percent."}
+
+Moving from 60% to 65% costs about `{python} mil(curve.loc[0.65, 'Annual Cost'] - curve.loc[0.6, 'Annual Cost'], 2)` a year. Moving from 90% to 95% costs about `{python} mil(curve.loc[0.95, 'Annual Cost'] - curve.loc[0.9, 'Annual Cost'], 2)`. The last few points of service are the most expensive.
+
+### What Moves the Cost
+
+![Change in Annual Cost by Assumption](../outputs/chart_what_matters.png){#fig-matters fig-alt="Bar chart of how much each assumption changes the annual cost. Call length has the largest effect."}
+
+```{python}
+#| label: tbl-scenarios
+#| tbl-cap: "Scenarios"
+s = scen.reset_index()
+cost = s["Annual Cost if It Lasts All Year"]
+table(pd.DataFrame({"Scenario": s["Scenario"], "Calls a Week": s["Calls a Week"].map("{:,.0f}".format), "People Needed": s["People Needed"].map("{:.0f}".format),
+                    f"Answered in Time with the {Z['people']}-Person Schedule": s["Service with the Current Schedule"].map(lambda v: "Over 99%" if v > 0.995 else f"{v:.0%}"),
+                    "Annual Cost if It Lasts All Year": ["Short Event" if pd.isna(v) and "Vacant" not in n else "Not Estimated" if pd.isna(v) else f"${v / 1e6:.1f}M" for n, v in zip(s["Scenario"], cost)]}))
+```
+
+For vacant positions, People Needed is the number of positions to budget so that enough of them are filled. The 25% example is a round number to show the effect of missing calls. It is not an estimate of how many the file misses.
+
+## Limitations
+
+1. **The public data misses some calls.** The size of the gap is unknown, so real volume and staffing would be higher.
+2. **Key facts are missing.** The file has no call lengths, hang-ups, or wait times. Call length, time off the phone, patience, benefits, and overtime pay are assumptions.
+3. **Every representative is treated the same.** In practice, some languages and topics need particular people, which raises the number required.
+4. **Work rules are simplified.** The city's rules on shift length, start times, and meals were not found, so the ones here are assumed.
+5. **Storms and news can't be forecast weeks ahead.** The schedule needs a separate plan for surge days.
+6. **Overflow companies aren't separated out.** The city uses an outside company for some overflow calls. The file doesn't say who answered each call, so the estimate assumes one team answers them all.
+7. **Night staffing is less certain.** Late-night inquiries have risen since late 2023 for reasons the data doesn't explain. A change in how calls are recorded is one possibility.
+8. **The budget year copies 2026.** Real volume may rise or fall.
+
+## Sources
+
+- [311 Call Center Inquiry](https://data.cityofnewyork.us/d/wewp-mm3p), NYC Open Data, Office of Technology and Innovation.
+- [Citywide Payroll Data](https://data.cityofnewyork.us/d/k397-673e), NYC Open Data, Office of Payroll Administration. No employee names were used.
+- [Mayor's Management Report, Fiscal 2026, 311 Chapter](https://www.nyc.gov/assets/operations/downloads/pdf/mmr2026/311.pdf) and the [Preliminary Report](https://www.nyc.gov/assets/operations/downloads/pdf/pmmr2026/311.pdf), for service results and call totals.
+- [amNY, December 28, 2026](https://www.amny.com/news/nyc-311-non-emergency-hotline-service-request/), for the six-minute average.
+- [Employer Costs for Employee Compensation, September 2026](https://www.bls.gov/news.release/ecec.t03.htm), U.S. Bureau of Labor Statistics, used to check that 50% for benefits is reasonable for state and local government office staff.
+- [Council Hearing Summary, April 25, 2024](https://citymeetings.nyc/meetings/new-york-city-council/2024-04-25-1000-am-committee-on-technology/), for the overflow company.
+- Menne and others (2012), Global Historical Climatology Network Daily, Version 3, NOAA, [doi:10.7289/V5D21VHZ](https://doi.org/10.7289/V5D21VHZ), for Central Park weather.
+
+The code, SQL files, and tests are in the [project repository](https://github.com/pct1992-hub/call-center-staffing).

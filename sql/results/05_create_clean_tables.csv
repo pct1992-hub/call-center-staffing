@@ -1,0 +1,5 @@
+DROP TABLE
+SELECT 87504
+ALTER TABLE
+half_hours,with_no_rows,clock_change_half_hours,inquiries
+87504,157,10,19512989

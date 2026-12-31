@@ -1,0 +1,9 @@
+Scenario,Calls a Week,People Needed,Service with the Current Schedule,Callers Who Hang Up,Annual Cost if It Lasts All Year
+Normal Week,53879.8667,262.0000,0.9546,0.0163,19666957.4322
+Cold Snap: 15% More Calls,61961.8467,297.5667,0.8085,0.0620,
+Holiday Week (Thanksgiving),46246.9999,228.3305,0.9627,0.0133,
+10% of Positions Vacant,53879.8667,291.1111,0.8472,0.0504,
+10% of Calls Move to Digital,48491.8800,238.5905,0.9879,0.0044,17871479.5131
+Seven-Minute Calls,53879.8667,302.5580,0.7790,0.0709,22718671.4074
+Five-Minute Calls,53879.8667,221.4857,0.9958,0.0016,16613585.5015
+25% More Calls than the File Shows,67349.8333,320.7282,0.6547,0.1069,24131272.7943
