@@ -61,8 +61,10 @@ def scheduler():
 
 
 @st.cache_data(max_entries=40, show_spinner=False)
-def solve(need, share):
-    return scheduler().solve(np.array(need), part_time_share=share, seconds=10, gap=0.012)
+def solve(need, share, first_need):
+    """With four-hour shifts, start from the best plan without them, so the extra choice never costs more."""
+    start = None if share == 0 else load()[2] if need == first_need else solve(need, 0.0, first_need)
+    return scheduler().solve(np.array(need), part_time_share=share, seconds=10, gap=0.012, better_than=start)
 
 
 @st.cache_data(max_entries=100, show_spinner=False)
@@ -136,7 +138,7 @@ for k, v in START.items():
 
 with st.sidebar:
     st.header("Your Assumptions")
-    st.caption("Change anything below, then press Update the Plan. New shifts take up to 15 seconds.")
+    st.caption("Change anything below, then press Update the Plan. New shifts take up to 15 seconds, or 30 with four-hour shifts.")
     st.button("Reset to the Starting Values", on_click=reset, width="stretch")
     with st.form("inputs", border=False):
         go = st.form_submit_button("Update the Plan", type="primary", width="stretch")
@@ -174,8 +176,8 @@ _, first_need = p.people_needed(p.demand(week, D), D)
 if part_share == 0 and np.array_equal(need, first_need):
     plan = saved
 else:
-    with st.spinner("Building the lowest-cost shifts. This can take 15 seconds."):
-        plan = solve(tuple(map(tuple, need.tolist())), part_share)
+    with st.spinner("Building the lowest-cost shifts. This can take 15 seconds, or 30 with four-hour shifts."):
+        plan = solve(tuple(map(tuple, need.tolist())), part_share, tuple(map(tuple, first_need.tolist())))
 
 st.title("Staffing and Budget Planner")
 st.write("How many people does a call center like NYC 311 need, when should they work, and what does it cost? The forecast covers January 11 to February 7, 2027, and comes from public counts of 311 inquiries.")

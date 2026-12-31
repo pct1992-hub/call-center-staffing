@@ -212,12 +212,13 @@ class Scheduler:
             top[self.nf + self.nm:] = 0
         return top
 
-    def solve(self, need, part_time_share=0.0, seconds=10, gap=0.004, spare=0.05, starts=None):
+    def solve(self, need, part_time_share=0.0, seconds=10, gap=0.004, spare=0.05, starts=None, better_than=None):
         """need is a 7 by 48 table of people to have on site. Returns None if no schedule fits.
 
         First allow fractions of people, which solves at once and gives a floor. Then keep the
         shifts that cost little or nothing extra there, and find whole people among those.
         starts limits the shift start times, as a list of half hours from 0 to 47.
+        better_than is a schedule that already fits. The search starts there, so the result never needs more hours.
         """
         need = np.asarray(need, float).reshape(336)
         top = self._top(need, part_time_share)
@@ -233,7 +234,11 @@ class Scheduler:
             drop = extra > spare
             drop[self.nf:self.nf + self.nm] = False
             top = np.where(drop, 0, top)
-        h = self._run(need, part_time_share, top, seconds, gap, True)
+        guess = None
+        if better_than is not None:
+            guess = np.concatenate([np.ravel(better_than[k]) for k in ("full", "meal", "part")]).astype(float)
+            top = np.maximum(top, guess)
+        h = self._run(need, part_time_share, top, seconds, gap, True, guess)
         if h is None:
             return None
         x = np.rint(h.getSolution().col_value)

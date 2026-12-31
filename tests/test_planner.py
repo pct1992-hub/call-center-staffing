@@ -91,6 +91,12 @@ def test_part_time_share_is_respected(need):
     assert (r["on_site"] >= need).all()
 
 
+def test_allowing_part_time_never_needs_more_hours(need, plan):
+    r = p.Scheduler().solve(need, part_time_share=0.2, seconds=8, better_than=plan)
+    assert r["paid_hours"] <= plan["paid_hours"]
+    assert (r["on_site"] >= need).all()
+
+
 def test_budget_adds_up_and_respects_the_overtime_limit():
     week = np.full((7, 48), 100.0)
     months = [dict(month=str(i), days=30, week=week * f, actual_share=1.0) for i, f in enumerate((1, 1.1, 0.9))]
